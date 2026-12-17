@@ -141,16 +141,16 @@ export const EXPERIENCE: ExperienceItem[] = [
       es: {
         org: "AstroFit",
         role: "Cofundador · Traspasado en 2026",
-        period: "2025 — 2026",
+        period: "2026",
         description:
-          "Software de gestión para gimnasios. Lo diseñé, lo construí y conseguimos clientes que lo usaban a diario. En 2026 traspasé el sistema, adaptado, a Gimnasio Gemza; la marca sigue siendo mía. Hasta diciembre los acompaño con soporte y ajustes menores.",
+          "Software de gestión para gimnasios. Lo diseñé, lo construí y conseguimos clientes que lo usaban a diario. En 2026 traspasé el sistema, adaptado, a Gimnasio Gemza; la marca sigue siendo mía. Los acompañé con soporte y ajustes menores hasta fin de 2026.",
       },
       en: {
         org: "AstroFit",
         role: "Co-founder · Transferred in 2026",
-        period: "2025 — 2026",
+        period: "2026",
         description:
-          "Management software for gyms. I designed it, built it and we signed clients who used it every day. In 2026 I transferred the system, adapted, to Gimnasio Gemza; the brand remains mine. Until December I'm supporting them with maintenance and minor fixes.",
+          "Management software for gyms. I designed it, built it and we signed clients who used it every day. In 2026 I transferred the system, adapted, to Gimnasio Gemza; the brand remains mine. I supported them with maintenance and minor fixes through the end of 2026.",
       },
     },
   },

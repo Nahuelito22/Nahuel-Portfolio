@@ -62,7 +62,7 @@ export const CASES: CaseStudy[] = [
     image: "/projects/astrofit.webp",
     link: "https://www.astrofitapp.com.ar/",
     stack: ["Astro", "Supabase", "TypeScript", "Playwright"],
-    period: "2025 — 2026",
+    period: "2026",
     // El maximo que alcanzo. Va en pasado: no envejece.
     metrics: [
       { value: "5", labelKey: "case.metrics.gyms" },
@@ -82,7 +82,7 @@ export const CASES: CaseStudy[] = [
         solution:
           "AstroFit reemplaza el cuaderno. Cada alumno tiene su ficha, las cuotas quedan registradas al cobrarlas y la asistencia se toma con un código QR en la puerta. El dueño abre el panel y ve de una sola vez lo que antes tenía que reconstruir de memoria: quién debe, quién viene y cuánto facturó.",
         result:
-          "Llegó a 5 gimnasios y 300 alumnos. El crecimiento dejó de ser un problema de administración: sumar alumnos no significaba sumar planillas. Cuando uno de los gimnasios pidió que los números de la caja no quedaran a la vista de quien pasa por el mostrador, la función estuvo lista en días. En 2026 traspasé el sistema a Gimnasio Gemza, con las modificaciones para adaptarlo a su operación; la marca AstroFit sigue siendo mía. Hasta diciembre los acompaño con soporte y ajustes menores.",
+          "Llegó a 5 gimnasios y 300 alumnos. El crecimiento dejó de ser un problema de administración: sumar alumnos no significaba sumar planillas. Cuando uno de los gimnasios pidió que los números de la caja no quedaran a la vista de quien pasa por el mostrador, la función estuvo lista en días. En 2026 traspasé el sistema a Gimnasio Gemza, con las modificaciones para adaptarlo a su operación; la marca AstroFit sigue siendo mía. Los acompañé con soporte y ajustes menores hasta fin de 2026.",
         stackNote:
           "Construido con Astro, Supabase y TypeScript. Los flujos que no pueden fallar —cobrar una cuota, dar de alta un alumno, registrar una asistencia— están cubiertos con pruebas automatizadas en Playwright. En la práctica significa que una mejora nueva no rompe lo que ya venía funcionando.",
       },
@@ -97,7 +97,7 @@ export const CASES: CaseStudy[] = [
         solution:
           "AstroFit replaces the notebook. Every member has a record, fees are logged as they're collected, and attendance is taken with a QR code at the door. The owner opens the dashboard and sees at a glance what used to be reconstructed from memory: who owes, who attends, and how much was billed.",
         result:
-          "It grew to 5 gyms and 300 members. Growth stopped being an admin problem: adding members no longer meant adding spreadsheets. When one of the gyms asked for the till figures to be hidden from whoever is standing at the counter, the feature shipped in days. In 2026 I transferred the system to Gimnasio Gemza, with the changes needed to fit their operation; the AstroFit brand remains mine. Until December I'm supporting them with maintenance and minor fixes.",
+          "It grew to 5 gyms and 300 members. Growth stopped being an admin problem: adding members no longer meant adding spreadsheets. When one of the gyms asked for the till figures to be hidden from whoever is standing at the counter, the feature shipped in days. In 2026 I transferred the system to Gimnasio Gemza, with the changes needed to fit their operation; the AstroFit brand remains mine. I supported them with maintenance and minor fixes through the end of 2026.",
         stackNote:
           "Built with Astro, Supabase and TypeScript. The flows that cannot fail — collecting a fee, registering a member, logging attendance — are covered by automated Playwright tests. In practice that means a new improvement doesn't break what was already working.",
       },
