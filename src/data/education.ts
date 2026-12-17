@@ -34,7 +34,7 @@ export const DEGREES: Degree[] = [
     },
     institution: "Universidad Siglo 21",
     period: { es: "2025 — hoy", en: "2025 — present" },
-    gpa: "8,55",
+    gpa: "8,39",
   },
   {
     title: {
@@ -43,7 +43,7 @@ export const DEGREES: Degree[] = [
     },
     institution: "CESIT 9-023",
     period: { es: "2024 — hoy", en: "2024 — present" },
-    gpa: "9,53",
+    gpa: "9,54",
   },
   {
     title: {
